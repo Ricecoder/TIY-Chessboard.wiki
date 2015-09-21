@@ -1,6 +1,12 @@
-Creating a two-dimensional array
+The array board is a representation of a chessboard. Within this array is a series of more arrays (multidimensional array). Each piece is represented by a letter (K=King, Q=Queen...etc). The uppercase letters are one team (black) and the lowercase letters represent the other (white). The board squares are represented by empty strings (' '). 
+Each move is represented by using the array index positions. For example if a P moved forward two positions it's move would look like this: 
+`board[4][4] = board[6][4];`
+ 
 
-The following creates a chess board as a two dimensional array of strings. The first move is made by copying the 'p' in (6,4) to (4,4). The old position (6,4) is made blank.
+The first `[ ]` represents the array within the board array and the second `[ ]` represents the place within that array that the piece is. 
+`board[6][4] = ' ';`
+Returns the former P position back to an empty string. If a piece was in the new spot and was "captured" it would look like this:
+`board[4][4] = 'P';`
 ```
 var board = [ 
   ['R','N','B','Q','K','B','N','R'],
